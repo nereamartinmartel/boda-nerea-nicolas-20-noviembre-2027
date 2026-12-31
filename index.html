@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nere &amp; Nico · 19 y 20 de noviembre de 2027</title>
+  <meta name="description" content="¡Nos casamos! Preboda y boda en Santa Brígida, Gran Canaria. Toda la información y confirmación de asistencia.">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, Telegram, redes...) -->
+  <!-- EDITAR al publicar: cambiar https://TU-DOMINIO por la dirección real de la web -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://TU-DOMINIO/">
+  <meta property="og:title" content="Nere &amp; Nico · 19-20 nov 2027">
+  <meta property="og:description" content="¡Nos casamos! Preboda y boda en Santa Brígida, Gran Canaria. Toda la info y confirmación de asistencia aquí.">
+  <meta property="og:image" content="https://TU-DOMINIO/img/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!--
+    TRADUCCIÓN: cada texto lleva su versión en inglés en data-en y en euskera en data-eu.
+    Al editar un texto en español, actualizad también su data-en y su data-eu.
+  -->
+
+  <!-- Idiomas (arriba a la derecha): se muestran los que no están activos -->
+  <nav class="lang-switch" aria-label="Idioma / Language / Hizkuntza">
+    <button type="button" data-lang="es" lang="es" hidden>Castellano</button>
+    <button type="button" data-lang="en" lang="en">English</button>
+    <button type="button" data-lang="eu" lang="eu">Euskara</button>
+  </nav>
+
+  <!-- ============ CABECERA ============ -->
+  <header class="hero">
+    <div class="hero-photo">
+      <img src="img/portada.jpg" alt="Nere y Nico paseando de la mano al atardecer junto al mar">
+    </div>
+    <div class="hero-text">
+      <p class="hero-pre" data-en="We’re getting married" data-eu="Ezkonduko gara">Nos casamos</p>
+      <h1 class="hero-names">Nere <span class="amp">&amp;</span> Nico</h1>
+      <p class="hero-dates" data-en="20 November 2027" data-eu="2027ko azaroaren 20a">20 de noviembre de 2027</p>
+      <p class="hero-place">Santa Brígida &middot; Gran Canaria</p>
+
+      <div class="countdown" id="countdown" aria-label="Cuenta atrás">
+        <div><span id="cd-days">0</span><small data-en="days" data-eu="egun">días</small></div>
+        <div><span id="cd-hours">0</span><small data-en="hours" data-eu="ordu">horas</small></div>
+        <div><span id="cd-min">0</span><small data-en="minutes" data-eu="minutu">minutos</small></div>
+        <div><span id="cd-sec">0</span><small data-en="seconds" data-eu="segundo">segundos</small></div>
+      </div>
+
+      <a href="#" data-survey class="btn btn-solid hero-cta" target="_blank" rel="noopener" data-en="RSVP" data-eu="Baieztatu zatozela">Confirma tu asistencia</a>
+    </div>
+  </header>
+
+  <!-- ============ NAVEGACIÓN (lleva a cada sección de la página) ============ -->
+  <nav class="tabs">
+    <a href="#bienvenida" class="tab" data-en="Welcome" data-eu="Ongi etorri">Bienvenida</a>
+    <a href="#preboda" class="tab" data-en="Pre-wedding" data-eu="Ezteiaurrea">Preboda</a>
+    <a href="#boda" class="tab" data-en="Wedding" data-eu="Ezkontza">Boda</a>
+    <a href="#alojamientos" class="tab" data-en="Where to stay" data-eu="Ostatua">Alojamientos</a>
+    <a href="#recomendaciones" class="tab" data-en="Recommendations" data-eu="Gomendioak">Recomendaciones</a>
+    <a href="#regalo" class="tab" data-en="Gift" data-eu="Oparia">Regalo</a>
+  </nav>
+
+  <main>
+
+    <!-- ============ 1. BIENVENIDA ============ -->
+    <section id="bienvenida" class="section">
+      <h2 data-en="Welcome" data-eu="Ongi etorri">Bienvenidos</h2>
+      <p class="lead" data-en="We want to celebrate more than just one day with you:<br><span class=&quot;one-line&quot;>we’re inviting you to share <em>a weekend</em> together in Gran Canaria.</span>" data-eu="Zuekin egun bat baino gehiago ospatu nahi dugu:<br><span class=&quot;one-line&quot;><em>asteburu bat</em> elkarrekin Gran Canarian partekatzera gonbidatzen zaituztegu.</span>">
+        Queremos celebrar con vosotros algo más que un día:<br>
+        <span class="one-line">os invitamos a compartir juntos <em>un fin de semana</em> en Gran Canaria.</span>
+      </p>
+      <p data-en="On <strong>Friday</strong> we warm up with a two-part pre-wedding:<br>First, we get moving with a bit of sport and, in the evening, we win it all back (with interest) with Canarian tapas and good wine." data-eu="<strong>Ostiralean</strong> ezkontzarako prestatuko gara bi zatiko ezteiaurre batekin:<br>Lehenik, kirol pixka batekin aktibatuko gara eta, gauean, dena berreskuratuko dugu (interesekin) mokadu kanariarrekin eta ardo onarekin.">
+        El <strong>viernes</strong> calentamos motores con una preboda en dos tiempos:<br>
+        Primero, nos activamos con un poco de deporte y, por la noche, lo recuperamos todo
+        (con intereses) a base de picoteo canario y buen vino.
+      </p>
+      <p data-en="On <strong>Saturday</strong>, rested (more or less), the big day arrives." data-eu="<strong>Larunbatean</strong>, atseden hartuta (gutxi gorabehera), egun handia iritsiko da.">
+        El <strong>sábado</strong>, ya descansados (más o menos), llega el gran día.
+      </p>
+      <p data-en="We’ve put this website together to make organising your trip as easy as possible. We hope you find it helpful!" data-eu="Web hau prestatu dugu bidaia antolatzea ahalik eta errazena izan dakizuen. Lagungarria izatea espero dugu!">
+        Hemos preparado esta web para intentar facilitaros al máximo la organización del viaje. ¡Esperamos que os sea de ayuda!
+      </p>
+
+      <div class="timeline">
+        <div class="t-day">
+          <!-- iconos: balón de fútbol y dos copas de champán brindando -->
+          <svg class="t-rings t-icons" viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="32" cy="22" r="15"/>
+            <path d="M32.0 16.5 L37.23 20.3 L35.23 26.45 L28.77 26.45 L26.77 20.3z" fill="currentColor"/>
+            <path d="M32.0 16.5L32.0 12.0M25.9 8.3L32.0 12.0L38.1 8.3M37.23 20.3L41.51 18.91M43.15 11.96L41.51 18.91L46.92 23.57M35.23 26.45L37.88 30.09M44.99 29.5L37.88 30.09L35.12 36.67M28.77 26.45L26.12 30.09M28.88 36.67L26.12 30.09L19.01 29.5M26.77 20.3L22.49 18.91M17.08 23.57L22.49 18.91L20.85 11.96" stroke-width="1.5"/>
+            <g transform="translate(82 37) rotate(14)"><path d="M-4 0h8M0 0v-10M-4.5-27h9l-1.2 12.5q-3.3 5-6.6 0z"/></g>
+            <g transform="translate(100 37) rotate(-14)"><path d="M-4 0h8M0 0v-10M-4.5-27h9l-1.2 12.5q-3.3 5-6.6 0z"/></g>
+            <path d="M91 1.5v3M85.5 3.5l1.8 1.8M96.5 3.5l-1.8 1.8" stroke-width="1.5"/>
+          </svg>
+          <h3 data-en="Friday 19 November" data-eu="Ostirala, azaroak 19">Viernes 19 de noviembre</h3>
+          <p class="t-tag" data-en="Pre-wedding" data-eu="Ezteiaurrea">Preboda</p>
+          <ul>
+            <li><span class="t-time" data-en="Midday" data-eu="Eguerdian">Mediodía</span> <span data-en="Sporty pre-wedding" data-eu="Kirol-ezteiaurrea">Preboda deportiva</span></li>
+            <li><span class="t-time">19:00 h</span> <span data-en="Canarian tapas dinner at Bodega Los Lirios" data-eu="Mokadu kanariarren afaria Bodega Los Lirios-en">Cena picoteo canario en Bodega Los Lirios</span></li>
+          </ul>
+          <a href="#preboda" class="btn" data-en="See pre-wedding" data-eu="Ikusi ezteiaurrea">Ver preboda</a>
+        </div>
+        <div class="t-day highlight">
+          <svg class="t-rings" viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="24" cy="24" r="13"/>
+            <circle cx="40" cy="24" r="13"/>
+          </svg>
+          <h3 data-en="Saturday 20 November" data-eu="Larunbata, azaroak 20">Sábado 20 de noviembre</h3>
+          <p class="t-tag" data-en="The wedding" data-eu="Ezkontza">La boda</p>
+          <ul>
+            <li><span class="t-time">13:00 h</span> <span data-en="Ceremony at Finca El Tribunal" data-eu="Zeremonia Finca El Tribunal-en">Ceremonia en Finca El Tribunal</span></li>
+            <li><span class="t-time" data-en="Then" data-eu="Ondoren">Después</span> <span data-en="Cocktail, banquet and party" data-eu="Koktela, bazkari eseria eta festa">Cóctel, banquete y fiesta</span></li>
+          </ul>
+          <a href="#boda" class="btn" data-en="See wedding" data-eu="Ikusi ezkontza">Ver boda</a>
+        </div>
+      </div>
+
+      <div class="rsvp">
+        <h3 data-en="Can we count on you?" data-eu="Etorriko zara?">¿Contamos contigo?</h3>
+        <p data-en="Help us organise everything by answering this short survey." data-eu="Mesedez lagun iezaguzu dena antolatzen, inkesta labur hau erantzunez.">Ayúdanos a organizarlo todo respondiendo a esta breve encuesta.</p>
+        <a href="#" data-survey class="btn btn-solid" target="_blank" rel="noopener" data-en="Answer the survey" data-eu="Erantzun inkestari">Responder encuesta</a>
+      </div>
+
+      <div class="story">
+        <div class="photos inicios">
+          <img src="img/inicios-1.jpg" alt="Nere y Nico en sus inicios" loading="lazy">
+          <img src="img/inicios-2.jpg" alt="Nere y Nico al atardecer junto al Palacio Real de Madrid" loading="lazy">
+        </div>
+      </div>
+
+      <p class="signature" data-en="With lots of love,<br><span>Nere &amp; Nico</span>" data-eu="Ilusio handiz,<br><span>Nere &amp; Nico</span>">Con mucha ilusión,<br><span>Nere &amp; Nico</span></p>
+    </section>
+
+    <!-- ============ 2. PREBODA ============ -->
+    <section id="preboda" class="section">
+      <h2 data-en="Pre-wedding" data-eu="Ezteiaurrea">Preboda</h2>
+      <p class="subtitle" data-en="Friday, 19 November 2027" data-eu="2027ko azaroaren 19a, ostirala">Viernes, 19 de noviembre de 2027</p>
+      <p class="lead" data-en="A day to get together, get moving with some sport, laugh a lot and raise a glass." data-eu="Elkartzeko, kirol pixka batekin aktibatzeko, barre asko eta topa egiteko eguna.">Un día para encontrarnos, activarnos con un poco de deporte, reírnos mucho y brindar.</p>
+
+      <ol class="day-timeline">
+        <!-- (i) Mediodía: preboda deportiva -->
+        <li class="dt-item">
+          <div class="dt-marker" aria-hidden="true">
+            <!-- icono: cronómetro -->
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 13.5V9.5M10 2.5h4M12 2.5V6M18.2 6.8l1.3-1.3"/></svg>
+          </div>
+          <div class="dt-body">
+            <p class="dt-time" data-en="Midday" data-eu="Eguerdian">Mediodía</p>
+            <h3 data-en="Sporty pre-wedding" data-eu="Kirol-ezteiaurrea">Preboda deportiva</h3>
+            <p data-en="We’re preparing something special. We’ll tell you the activity, place and time very soon. Start warming up!" data-eu="Zerbait berezia prestatzen ari gara. Laster esango dizuegu jarduera, lekua eta ordua. Berotzen hasi!">
+              Estamos preparando algo especial. Muy pronto os contaremos
+              la actividad, el lugar y la hora. ¡Id calentando!
+            </p>
+            <span class="badge" data-en="Coming soon" data-eu="Laster">Próximamente</span>
+            <div class="photos">
+              <img src="img/deporte.jpg" alt="Nere y Nico con la bici junto a un lago" loading="lazy">
+              <img src="img/montana.jpg" alt="Nico llevando a Nere a caballito en una laguna de montaña" loading="lazy">
+            </div>
+          </div>
+        </li>
+
+        <!-- (ii) 19:00: cena picoteo canario -->
+        <li class="dt-item">
+          <div class="dt-marker" aria-hidden="true">
+            <!-- icono: copa de vino -->
+            <svg viewBox="0 0 24 24"><path d="M7.5 2.5h9l-.6 5.2a3.9 3.9 0 0 1-7.8 0z"/><path d="M8 7h8M12 11.6v8.4M8.5 21.5h7"/></svg>
+          </div>
+          <div class="dt-body">
+            <p class="dt-time">19:00 h</p>
+            <h3 data-en="Canarian tapas dinner" data-eu="Mokadu kanariarren afaria">Cena picoteo canario</h3>
+            <p data-en="After a shower, we’ll meet at Bodega Los Lirios for tapas, a toast with local wine and a relaxed evening before the big day." data-eu="Dutxatu ondoren, Bodega Los Lirios-en elkartuko gara mokadutxoak jateko, bertako ardoarekin topa egiteko eta egun handiaren aurretik giro lasaiaz gozatzeko.">
+              Después de la ducha, nos vemos en Bodega Los Lirios para picar,
+              brindar con vino de la tierra y disfrutar de un ambiente relajado
+              antes del gran día.
+            </p>
+            <dl>
+              <dt data-en="Place" data-eu="Lekua">Lugar</dt><dd>Bodega Los Lirios, Santa Brígida</dd>
+              <dt data-en="Dress code" data-eu="Janzkera">Vestimenta</dt><dd data-en="Casual" data-eu="Kasuala">Casual</dd>
+            </dl>
+            <a href="https://www.google.com/maps/place/Bodega+Los+Lirios/@28.0417349,-15.4611193,17z/data=!4m17!1m10!3m9!1s0xc4096f366dbc8ab:0xf8b5fb7db7ba4dc0!2sBodega+Los+Lirios!8m2!3d28.0417167!4d-15.4610736!10e5!14m1!1BCgIgAQ!16s%2Fg%2F1hc0tdvj6!3m5!1s0xc4096f366dbc8ab:0xf8b5fb7db7ba4dc0!8m2!3d28.0417167!4d-15.4610736!16s%2Fg%2F1hc0tdvj6?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" class="btn" target="_blank" rel="noopener" data-en="How to get there" data-eu="Nola iritsi">Cómo llegar</a>
+            <figure class="banner">
+              <div class="photos landscape">
+                <img src="img/lirios-2.jpg" alt="Bodega Los Lirios entre viñedos" loading="lazy">
+                <img src="img/lirios-1.jpg" alt="Vino de Los Lirios y picoteo entre las viñas" loading="lazy">
+              </div>
+              <figcaption>Bodega Los Lirios · Santa Brígida</figcaption>
+            </figure>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ 3. BODA ============ -->
+    <section id="boda" class="section">
+      <h2 data-en="The wedding" data-eu="Ezkontza">La boda</h2>
+      <p class="subtitle" data-en="Saturday, 20 November 2027" data-eu="2027ko azaroaren 20a, larunbata">Sábado, 20 de noviembre de 2027</p>
+      <p class="lead" data-en="The day we’ve been looking forward to so much." data-eu="Hainbeste ilusioz itxaroten dugun eguna.">El día que esperamos con tanta ilusión.</p>
+
+      <figure class="banner">
+        <img src="img/finca.jpg" alt="Vista aérea de Finca El Tribunal" loading="lazy">
+        <figcaption>Finca El Tribunal · Santa Brígida</figcaption>
+      </figure>
+
+      <ol class="schedule">
+        <li><span class="s-time">13:00</span><span class="s-what" data-en="Ceremony" data-eu="Zeremonia">Ceremonia</span></li>
+        <li><span class="s-time">14:00</span><span class="s-what" data-en="Long cocktail reception" data-eu="Koktel luzea">Cóctel largo</span></li>
+        <li><span class="s-time">16:00</span><span class="s-what" data-en="Banquet: main course and dessert" data-eu="Bazkari eseria: plater nagusia eta postrea">Banquete: principal y postre</span></li>
+        <li><span class="s-time">18:30</span><span class="s-what" data-en="Party!" data-eu="Festa!">¡Fiesta!</span></li>
+      </ol>
+
+      <div class="cards">
+        <article class="card">
+          <h3 data-en="Where" data-eu="Non">Dónde</h3>
+          <p>Finca El Tribunal<br>Santa Brígida, Gran Canaria</p>
+          <dl>
+            <dt data-en="Dress code" data-eu="Janzkera">Vestimenta</dt><dd data-en="Formal" data-eu="Formala">Formal</dd>
+          </dl>
+          <a href="https://www.google.com/maps/place/Finca+El+Tribunal/@28.0232751,-15.5150067,17z/data=!4m15!1m8!3m7!1s0xc4091a9395300ed:0xb9e3a9b2b0633e87!2sFinca+El+Tribunal!8m2!3d28.0232751!4d-15.5150067!10e5!16s%2Fg%2F11s957hqdz!3m5!1s0xc4091a9395300ed:0xb9e3a9b2b0633e87!8m2!3d28.0232751!4d-15.5150067!16s%2Fg%2F11s957hqdz?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" class="btn" target="_blank" rel="noopener" data-en="How to get there" data-eu="Nola iritsi">Cómo llegar</a>
+        </article>
+        <article class="card">
+          <h3 data-en="RSVP" data-eu="Baieztatu zatozela">Confirma tu asistencia</h3>
+          <p data-en="We’d be grateful to know if you’re coming, which parts of the weekend you’ll join and anything else we should keep in mind." data-eu="Eskertuko genuke jakitea: etorriko zaren, asteburuko zein zatitara, eta kontuan hartu beharko genukeen edozein xehetasun.">Agradeceríamos saber si vienes, a qué partes del fin de semana y cualquier detalle que debamos tener en cuenta.</p>
+          <a href="#" data-survey class="btn btn-solid" target="_blank" rel="noopener" data-en="Answer the survey" data-eu="Erantzun inkestari">Responder encuesta</a>
+        </article>
+      </div>
+
+      <div class="dresscode">
+        <img src="img/guapos.jpg" alt="Nere y Nico vestidos de boda junto al mar" loading="lazy">
+        <div>
+          <p class="t-tag" data-en="Dress code · Formal" data-eu="Janzkera · Formala">Dress code · Formal</p>
+          <h3 data-en="Time to dress up!" data-eu="Dotore jartzeko garaia!">¡Toca ponerse elegante!</h3>
+          <p data-en="As you can see, we’ve been practising. Now it’s your turn: get the suit out of the wardrobe, iron that tie and pick the dress you’ve been saving for a special occasion." data-eu="Ikusten duzuenez, gu praktikatzen aritu gara. Orain zuen txanda da: trajea armairutik atera, gorbata lisundu eta aspalditik egun berezi baterako gordeta zenuten soinekoa aukeratu.">
+            Nosotros ya hemos ido practicando, como podéis ver. Ahora os toca a vosotros:
+            sacad el traje del armario, planchad esa corbata y elegid el vestido que
+            llevabais tiempo guardando para una ocasión especial.
+          </p>
+          <p data-en="But be smart about it: the cocktail reception will be long and there will be many hours of dancing. Thin heels and shoes that pinch are best left at home (or bring a plan B in your bag)." data-eu="Hori bai, dotore baina buruz: koktela luzea izango da eta dantza-ordu asko izango dira. Takoi meheak eta estutzen duten zapatak, hobe etxean uztea (edo ekarri B plan bat poltsan).">
+            Eso sí, elegantes pero con cabeza: el cóctel será largo y habrá muchas horas de baile.
+            Los tacones finos y el zapato que aprieta, mejor dejarlos en casa
+            (o traed un plan B en el bolso).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. ALOJAMIENTOS ============ -->
+    <section id="alojamientos" class="section">
+      <h2 data-en="Where to stay" data-eu="Ostatua">Alojamientos</h2>
+      <p class="lead" data-en="So all you have to worry about is enjoying the weekend." data-eu="Asteburuaz gozatzea, hori izan dadila zuen kezka bakarra.">Para que solo tengáis que preocuparos de disfrutar del fin de semana.</p>
+
+      <figure class="banner">
+        <div class="photos trio hotel">
+          <img src="img/hotel-2.jpg" alt="Jardines del Hotel Escuela Santa Brígida" loading="lazy">
+          <img src="img/hotel-1.jpg" alt="Habitación del Hotel Escuela Santa Brígida" loading="lazy">
+          <img src="img/hotel-3.jpg" alt="Fachada del Hotel Escuela Santa Brígida" loading="lazy">
+        </div>
+      </figure>
+
+      <article class="card feature">
+        <p class="t-tag" data-en="Recommended hotel" data-eu="Gomendatutako ostatua">Alojamiento recomendado</p>
+        <h3>Hotel Escuela Santa Brígida</h3>
+        <p class="discount" data-en="<span>10%</span> discount for guests" data-eu="<span>10%-ko</span> deskontua gonbidatuentzat"><span>10%</span> de descuento para invitados</p>
+        <p data-en="We’ve reserved a block of rooms at a discount. To get it, when you call the hotel please say (in Spanish):" data-eu="Deskontudun gela-blokeo bat erreserbatu dugu. Deskontua lortzeko, hotelera deitzean esan hau (gaztelaniaz):">
+          Hemos reservado un bloqueo de habitaciones con descuento. Para conseguirlo,
+          al llamar al hotel identificaos como:
+        </p>
+        <blockquote>
+          «Invitados de la boda externa del 20/11/2027 de Nerea y Nicolás,
+          para la que ya hay un bloqueo de habitaciones»
+        </blockquote>
+        <p class="tip" data-en="<strong>Tip:</strong> if you can, call Monday to Friday in the morning, when Vanessa and Mario (from the revenue department), who know about the booking, are there. At any other time, the reception team will be happy to help." data-eu="<strong>Aholkua:</strong> ahal baduzue, deitu astelehenetik ostiralera goizez, erreserbaren berri duten Vanessa eta Mario (revenue sailekoak) bertan daudenean. Beste edozein unetan, harrera-taldeak gustura lagunduko dizue.">
+          <strong>Consejo:</strong> si podéis, llamad de lunes a viernes por la mañana,
+          cuando están Vanessa y Mario (del departamento de revenue), que conocen la reserva.
+          En cualquier otro momento, el equipo de recepción os atenderá encantado.
+        </p>
+        <div class="btn-row">
+          <a href="tel:+34928478400" class="btn btn-solid" data-en="Call · +34 928 478 400" data-eu="Deitu · 928 478 400">Llamar · 928 478 400</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Escuela+Santa+Br%C3%ADgida%2C+Gran+Canaria" class="btn" target="_blank" rel="noopener" data-en="See location" data-eu="Kokapena ikusi">Ver ubicación</a>
+        </div>
+      </article>
+
+      <div class="note">
+        <h4 data-en="Prefer another part of the island?" data-eu="Uharteko beste toki bat nahiago duzue?">¿Preferís otra zona de la isla?</h4>
+        <p data-en="We chose this hotel as a reference because it’s only 15 minutes by bus from the venue. But if you’d rather stay somewhere else in Gran Canaria, write to us and we’ll send you our recommendations." data-eu="Hotel hau erreferentzia gisa aukeratu dugu, finkatik guaguaz 15 minutura baino ez dagoelako. Baina Gran Canariako beste toki batean ostatu hartu nahi baduzue, idatz iezaguzue eta gure gomendioak bidaliko dizkizuegu.">
+          Hemos escogido este hotel como referencia porque está a solo 15 minutos en guagua
+          de la finca. Pero si os apetece alojaros en otra parte de Gran Canaria,
+          escribidnos y os pasamos nuestras recomendaciones.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 5. RECOMENDACIONES ============ -->
+    <section id="recomendaciones" class="section">
+      <h2 data-en="Recommendations" data-eu="Gomendioak">Recomendaciones</h2>
+      <p class="lead" data-en="Staying a few more days? Gran Canaria is our home and these are our favourite spots, so you can enjoy it like we do." data-eu="Egun batzuk gehiago geratuko zarete? Gran Canaria gure etxea da, eta hauek dira gure txoko gogokoenak, guk bezala goza dezazuen.">
+        ¿Os quedáis unos días más? Gran Canaria es nuestra casa y estos son
+        nuestros rincones favoritos para que la disfrutéis como nosotros.
+      </p>
+
+      <!-- Transporte -->
+      <h3 class="section-title" data-en="Getting around" data-eu="Nola mugitu">Cómo moverse</h3>
+      <div class="cards three">
+        <article class="card transport">
+          <div class="icon-badge" aria-hidden="true">
+            <!-- icono: avión -->
+            <svg viewBox="0 0 24 24"><path d="M10.5 13.5 3 11l1.2-1.2 8 .8 4.6-4.6c.8-.8 2.2-.9 2.8-.3.6.6.5 2-.3 2.8l-4.6 4.6.8 8L14.3 22l-2.5-7.5-3.6 3.6.3 2.4-1.1 1.1-1.6-3.2-3.2-1.6 1.1-1.1 2.4.3z"/></svg>
+          </div>
+          <h4 data-en="Only one airport!" data-eu="Aireportu bakarra dago!">¡Solo hay un aeropuerto!</h4>
+          <p data-en="Gran Canaria Airport (LPA), on the east coast, about 30 minutes by car from Santa Brígida. Careful when booking: if you see “Tenerife North” or “Tenerife South”, that’s another island." data-eu="Gran Canariako aireportua (LPA), ekialdeko kostaldean, Santa Brígidatik autoz 30 minutu ingurura. Kontuz erreserbatzean: «Tenerife Norte» edo «Tenerife Sur» ikusten baduzue, beste uharte bat da.">
+            Aeropuerto de Gran Canaria (LPA), en la costa este, a unos 30 minutos en coche de
+            Santa Brígida. Ojo al reservar: si veis «Tenerife Norte» o «Tenerife Sur», es otra isla.
+          </p>
+        </article>
+        <article class="card transport">
+          <div class="icon-badge" aria-hidden="true">
+            <!-- icono: coche -->
+            <svg viewBox="0 0 24 24"><path d="M4 16.5V12l2-5.5h12L20 12v4.5"/><path d="M3 16.5h18v2.5H3zM4 12h16"/><circle cx="7.5" cy="14.3" r=".6"/><circle cx="16.5" cy="14.3" r=".6"/><path d="M5.5 19v1.5M18.5 19v1.5"/></svg>
+          </div>
+          <h4 data-en="Hire a car" data-eu="Alokairuko autoa">Coche de alquiler</h4>
+          <p data-en="If you plan to explore the island, we recommend hiring a car: it’s the easiest way to reach villages, beaches and viewpoints. You can pick one up at the airport itself. Book in advance, November is a busy month." data-eu="Uhartean zehar mugitzeko asmoa baduzue, auto bat alokatzea gomendatzen dizuegu: herri, hondartza eta begiratokietara iristeko modurik erosoena da. Aireportuan bertan jaso dezakezue. Aldez aurretik erreserbatu, azaroan eskaera handia dago eta.">
+            Si vais a moveros por la isla, os recomendamos alquilar un coche: es la forma más
+            cómoda de llegar a pueblos, playas y miradores. Lo podéis recoger en el propio
+            aeropuerto. Reservad con antelación, en noviembre hay mucha demanda.
+          </p>
+        </article>
+        <article class="card transport">
+          <div class="icon-badge" aria-hidden="true">
+            <!-- icono: guagua -->
+            <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M8 3v8M16 3v8"/><circle cx="8" cy="14.5" r=".6"/><circle cx="16" cy="14.5" r=".6"/><path d="M7 18v2.5M17 18v2.5"/></svg>
+          </div>
+          <h4 data-en="Guaguas (buses)" data-eu="Guaguak (autobusak)">Guaguas</h4>
+          <p data-en="Here we call the bus a “guagua”. There are buses from the airport to Las Palmas and between the main towns, but to explore the island a car gives you much more freedom." data-eu="Hemen autobusari «guagua» deitzen diogu. Aireportutik Las Palmasera eta herri nagusien artean guaguak badaude, baina uhartea ezagutzeko autoak askatasun handiagoa ematen du.">
+            Aquí al autobús lo llamamos guagua. Hay guaguas desde el aeropuerto a Las Palmas y
+            entre los principales pueblos, pero para recorrer la isla el coche da mucha más libertad.
+          </p>
+        </article>
+      </div>
+
+      <!-- Pueblos -->
+      <div class="icon-badge section-icon" aria-hidden="true">
+        <!-- icono: pueblito -->
+        <svg viewBox="0 0 24 24"><path d="M2.5 21h19"/><path d="M4 21v-7l4-3 4 3v7"/><path d="M7 21v-3h2v3"/><path d="M14 21V9.5l2.5-3 2.5 3V21"/><path d="M16.5 2.5v4M15.3 3.8h2.4"/><path d="M15.8 13h1.4"/></svg>
+      </div>
+      <h3 class="section-title" data-en="Villages you can’t miss" data-eu="Galdu ezin dituzuen herriak">Pueblos que no os podéis perder</h3>
+      <div class="cards three">
+        <article class="card">
+          <h4>Tejeda</h4>
+          <p data-en="Up in the summit and one of the most beautiful villages in Spain. Views of Roque Nublo and Bentayga, and almond sweets to take home." data-eu="Gailurraren erdian eta Espainiako herri politenetako bat. Roque Nublorako eta Bentaygarako bistak, eta etxera eramateko almendra-gozokiak.">En plena cumbre y uno de los pueblos más bonitos de España. Vistas al Roque Nublo y al Bentayga, y dulces de almendra para llevar.</p>
+        </article>
+        <article class="card">
+          <h4>Arucas</h4>
+          <p data-en="Its volcanic-stone church that looks like a cathedral, and the Arehucas rum distillery, with guided visits." data-eu="Katedral bat dirudien harri bolkanikozko eliza, eta Arehucas ron-destilategia, bisita gidatuekin.">Su iglesia de piedra volcánica, que parece una catedral, y la destilería de ron Arehucas, con visita incluida.</p>
+        </article>
+        <article class="card">
+          <h4>Teror</h4>
+          <p data-en="Cobbled streets, wooden balconies and the Basilica of El Pino. There’s a market on Sundays: don’t leave without trying chorizo de Teror." data-eu="Galtzada-harrizko kaleak, egurrezko balkoiak eta Pinoko Basilika. Igandeetan azoka dago: ez joan Teror-eko txorizoa probatu gabe.">Calles empedradas, balcones de madera y la Basílica del Pino. El domingo hay mercadillo: no os vayáis sin probar el chorizo de Teror.</p>
+        </article>
+        <article class="card">
+          <h4>Agaete</h4>
+          <p data-en="A white village by the sea, with Puerto de las Nieves, fresh fish and the valley where coffee is grown." data-eu="Itsasertzeko herri zuria, Puerto de las Nieves portuarekin, arrain freskoarekin eta kafea lantzen den haranarekin.">Pueblo blanco junto al mar, con el Puerto de las Nieves, pescado fresco y el valle donde se cultiva café.</p>
+        </article>
+        <article class="card">
+          <h4>Vegueta · Las Palmas</h4>
+          <p data-en="The neighbourhood where the city was born: Santa Ana Cathedral, Casa de Colón and squares perfect for a stroll and some tapas." data-eu="Hiria jaio zen auzoa: Santa Ana katedrala, Kolonen Etxea eta paseatzeko eta tapa batzuk hartzeko plaza ezin hobeak.">El barrio donde nació la ciudad: la Catedral de Santa Ana, la Casa de Colón y plazas perfectas para un paseo y unas tapas.</p>
+        </article>
+        <article class="card">
+          <h4>Mogán</h4>
+          <p data-en="In the south, the “little Venice of the Canaries”: a harbour with canals, white houses and bougainvillea everywhere." data-eu="Hegoaldean, «Kanarietako Venezia txikia»: kanaldun portua, etxe zuriak eta bugainbileak nonahi.">En el sur, la «pequeña Venecia de Canarias»: puerto con canales, casitas blancas y buganvillas por todas partes.</p>
+        </article>
+      </div>
+
+      <!-- Playas -->
+      <div class="icon-badge section-icon" aria-hidden="true">
+        <!-- icono: playa (sombrilla y olas) -->
+        <svg viewBox="0 0 24 24"><path d="M4.5 10.5a7.5 6 0 0 1 15 0z"/><path d="M12 4.5v12"/><path d="M2.5 19.5c1.6 0 1.6-1 3.2-1s1.6 1 3.2 1 1.6-1 3.1-1 1.6 1 3.2 1 1.6-1 3.2-1 1.6 1 3.1 1"/></svg>
+      </div>
+      <h3 class="section-title" data-en="Our favourite beaches" data-eu="Gure hondartza gogokoenak">Nuestras playas favoritas</h3>
+      <div class="cards three">
+        <article class="card">
+          <h4>Playa de Sardina</h4>
+          <p data-en="A small cove in Gáldar with crystal-clear water, ideal for snorkelling. And its sunsets are among the best on the island." data-eu="Gáldarreko kala txiki bat, ur gardenekin, snorkela egiteko aproposa. Eta bertako ilunabarrak uharteko onenetakoak dira.">Una calita en Gáldar con agua cristalina, ideal para hacer snorkel. Y sus atardeceres son de los mejores de la isla.</p>
+        </article>
+        <article class="card">
+          <h4>Playa de Maspalomas</h4>
+          <p data-en="Kilometres of sand next to the dunes and the lighthouse. A walk through the dunes is almost compulsory." data-eu="Kilometroetako hondarra dunen eta itsasargiaren ondoan. Dunetan zehar paseatzea ia derrigorrezkoa da.">Kilómetros de arena junto a las dunas y el faro. Un paseo por las dunas es casi obligatorio.</p>
+        </article>
+        <article class="card">
+          <h4 data-en="Agaete natural pools" data-eu="Agaeteko igerileku naturalak">Piscinas naturales de Agaete</h4>
+          <p data-en="Volcanic rock pools by the sea, for a calm swim even when the waves are up." data-eu="Itsasertzeko harri bolkanikozko igerilekuak, olatuak egonda ere lasai bainatzeko.">Piscinas de roca volcánica junto al mar, para bañarse tranquilos aunque haya oleaje.</p>
+        </article>
+        <article class="card">
+          <h4>Playa de Las Canteras</h4>
+          <p data-en="The city beach: a natural reef protects it from the waves and its promenade is perfect for walking or running." data-eu="Hiriko hondartza: arrezife natural batek olatuetatik babesten du, eta itsas pasealekua ezin hobea da ibiltzeko edo korrika egiteko.">La playa de la ciudad: un arrecife natural la protege del oleaje y tiene un paseo marítimo perfecto para caminar o correr.</p>
+        </article>
+        <article class="card">
+          <h4>Playa del Confital</h4>
+          <p data-en="Wild and quiet, a short walk from Las Canteras, with views over the whole city. Popular with surfers." data-eu="Basatia eta lasaia, Las Canterasetik urrats batera, hiri osoaren bistekin. Surflarien gogokoa.">Salvaje y tranquila, a un paso de Las Canteras, con vistas a toda la ciudad. Muy de surfistas.</p>
+        </article>
+      </div>
+
+      <!-- Rutas -->
+      <div class="rsvp">
+        <div class="icon-badge" aria-hidden="true">
+          <!-- icono: monte -->
+          <svg viewBox="0 0 24 24"><path d="M2 20 9 8.5l4 6.5 3-4.5 6 9.5z"/><path d="M7 11.8l2 1.2 1.9-1.2"/></svg>
+        </div>
+        <h3 data-en="Hikes and routes" data-eu="Ibilbideak">Rutas</h3>
+        <p data-en="Hiking, cycling, summit or coast… we have so many favourite routes they don’t fit here. <strong>Ask us!</strong> We’ll recommend the one that suits you best." data-eu="Mendi-ibiliak, bizikleta, gailurra edo kostaldea… hainbeste ibilbide gogoko ditugu, ezen hemen ez baitira sartzen. <strong>Galdetu iezaguzue!</strong> Zuei hobekien egokitzen zaizuena gomendatuko dizuegu.">
+          Senderismo, bici, cumbre o costa… tenemos tantas rutas favoritas que no caben aquí.
+          <strong>¡Preguntadnos!</strong> Os recomendamos la que mejor encaje con vosotros.
+        </p>
+        <p data-en="Even so, we recommend these areas:" data-eu="Hala ere, eremu hauek gomendatzen dizkizuegu:">No obstante, os recomendamos las siguientes zonas:</p>
+        <div class="cards four">
+          <article class="card">
+            <h4>Artenara</h4>
+            <p data-en="The highest municipality on the island, with cave houses and views over the Caldera de Tejeda." data-eu="Uharteko udalerririk altuena, kobazulo-etxeekin eta Tejedako Calderarako bistekin.">El municipio más alto de la isla, con casas cueva y vistas a la Caldera de Tejeda.</p>
+          </article>
+          <article class="card">
+            <h4>Los Tilos de Moya</h4>
+            <p data-en="One of the last laurel forests left on Gran Canaria." data-eu="Gran Canarian geratzen diren azken laurisilva-basoetako bat.">Uno de los últimos bosques de laurisilva de Gran Canaria.</p>
+          </article>
+          <article class="card">
+            <h4>Los Llanos de la Pez</h4>
+            <p data-en="A pine forest up in the summit, near Pico de las Nieves. Perfect for a walk among the pines." data-eu="Pinudia gailurraren erdian, Pico de las Nieves-etik gertu. Pinuen artean paseatzeko aproposa.">Pinar en plena cumbre, cerca del Pico de las Nieves. Ideal para pasear entre pinos.</p>
+          </article>
+          <article class="card">
+            <h4>Fontanales</h4>
+            <p data-en="A green corner in the Moya highlands, surrounded by pine forests and trails." data-eu="Moyako goialdeko txoko berdea, pinudiz eta bidezidorrez inguratua.">Rincón verde en las alturas de Moya, rodeado de pinares y senderos.</p>
+          </article>
+        </div>
+      </div>
+
+      <!--
+        Recomendaciones por zonas (para añadir una zona, copiar un bloque .zone).
+        FOTOS: cada <div class="photo-slot" data-label="..."></div> es un hueco.
+        Para poner la foto, sustituirlo por <img src="img/NOMBRE.jpg" alt="...">
+      -->
+      <h3 class="section-title" data-en="Our recommendations by area" data-eu="Gure gomendioak eremuka">Nuestras recomendaciones por zonas</h3>
+      <p class="lead" data-en="What to see and where to eat, for those of you staying longer." data-eu="Zer ikusi eta non jan, denbora gehiago geratzen zaretenontzat.">Qué ver y dónde comer para quienes os quedéis más tiempo.</p>
+
+      <article class="zone">
+        <h3>Las Palmas de Gran Canaria</h3>
+        <p class="t-tag" data-en="The city" data-eu="Hiria">La ciudad</p>
+        <div class="zone-photos">
+          <figure><img src="img/vegueta.jpg" alt="Calle empedrada de Vegueta con balcones de madera" loading="lazy"><figcaption>Vegueta</figcaption></figure>
+          <figure><img src="img/canteras.jpg" alt="Barcas en la Playa de Las Canteras al atardecer" loading="lazy"><figcaption>Las Canteras</figcaption></figure>
+          <figure><img src="img/confital.jpg" alt="El Confital con Las Palmas de Gran Canaria al fondo" loading="lazy"><figcaption>El Confital</figcaption></figure>
+        </div>
+        <div class="zone-grid">
+          <div>
+            <h4 data-en="What to see" data-eu="Zer ikusi">Qué ver</h4>
+            <ul>
+              <li>Vegueta</li>
+              <li>Playa de Las Canteras</li>
+              <li>Playa del Confital</li>
+            </ul>
+          </div>
+          <div>
+            <h4 data-en="Restaurants" data-eu="Jatetxeak">Restaurantes</h4>
+            <ul>
+              <li>La Casa Roja <small>· Las Canteras</small></li>
+              <li>Restaurante La Marinera <small>· Las Canteras</small></li>
+              <li>Camino al Jamonal <small>· Las Canteras</small></li>
+              <li>El Mirador del Atlante <small>· Las Canteras</small></li>
+              <li>El Padrino <small>· El Confital</small></li>
+              <li>El Embarcadero <small>· Muelle Deportivo</small></li>
+              <li>Triciclo <small>· Vegueta</small></li>
+              <li>Casa Montesdeoca <small>· Vegueta</small></li>
+            </ul>
+          </div>
+          <div>
+            <h4 data-en="Breakfast cafés" data-eu="Gosaltzeko kafetegiak">Cafeterías para desayunar</h4>
+            <ul>
+              <li>Calima <small>· Las Canteras</small></li>
+              <li>Donde Álvaro <small>· Las Canteras</small></li>
+              <li>Chanito Specialty Coffee <small>· Las Canteras</small></li>
+              <li>Cool Beans <small>· Vegueta</small></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="zone">
+        <h3>Teror</h3>
+        <p class="t-tag" data-en="The north" data-eu="Iparraldea">El norte</p>
+        <div class="zone-photos">
+          <figure><img src="img/teror-basilica.jpg" alt="Basílica de Nuestra Señora del Pino en Teror" loading="lazy"><figcaption data-en="Basilica of El Pino" data-eu="Pinoko Basilika">Basílica del Pino</figcaption></figure>
+          <figure><img src="img/teror-mercadillo.jpg" alt="Mercadillo de los domingos en Teror" loading="lazy"><figcaption data-en="Sunday market" data-eu="Igandeko azoka">Mercadillo</figcaption></figure>
+          <figure><img src="img/teror-calles.jpg" alt="Calle de Teror con balcones de madera" loading="lazy"><figcaption data-en="Streets of Teror" data-eu="Teror-eko kaleak">Calles de Teror</figcaption></figure>
+        </div>
+        <div class="zone-grid">
+          <div>
+            <h4 data-en="What to see" data-eu="Zer ikusi">Qué ver</h4>
+            <ul class="detail">
+              <li><strong data-en="Basilica of Our Lady of El Pino" data-eu="Pinoko Andre Mariaren Basilika">Basílica de Nuestra Señora del Pino</strong>
+                <small data-en="You can go up to see the Virgin from the back, and there’s a small museum about her history with a permanent exhibition of the Virgin of El Pino’s dresses." data-eu="Atzealdetik Ama Birjina ikustera igo daiteke, eta bere historiari buruzko museo txiki bat dago, Pinoko Ama Birjinaren soinekoen erakusketa iraunkor batekin.">Se puede subir a ver a la Virgen por la parte trasera, y hay un pequeño museo
+                sobre su historia con una exposición permanente de los vestidos de la Virgen del Pino.</small></li>
+              <li><strong data-en="Teror market" data-eu="Teror-eko azoka">Mercadillo de Teror</strong>
+                <small data-en="Every Sunday from 9:00 to 15:00. You have to try chorizo de Teror." data-eu="Igande guztietan, 9:00etatik 15:00etara. Teror-eko txorizoa probatu behar da.">Todos los domingos de 9:00 a 15:00. Hay que probar el chorizo de Teror.</small></li>
+              <li><strong data-en="Its streets" data-eu="Bere kaleak">Sus calles</strong>
+                <small data-en="Beautiful: wooden balconies and traditional houses for an unhurried stroll." data-eu="Ederrak: egurrezko balkoiak eta etxe tradizionalak, presarik gabe paseatzeko.">Preciosas: balcones de madera y casas tradicionales para pasear sin prisa.</small></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="zone">
+        <h3>Arucas</h3>
+        <p class="t-tag" data-en="The north" data-eu="Iparraldea">El norte</p>
+        <div class="zone-photos one">
+          <figure><img src="img/arucas.jpg" style="object-position: center top" alt="Iglesia de San Juan Bautista de Arucas con la Montaña de Arucas al fondo" loading="lazy"><figcaption data-en="Church of San Juan Bautista" data-eu="San Joan Bataiatzailearen eliza">Iglesia de San Juan Bautista</figcaption></figure>
+        </div>
+        <div class="zone-grid">
+          <div>
+            <h4 data-en="What to see" data-eu="Zer ikusi">Qué ver</h4>
+            <ul class="detail">
+              <li><strong data-en="Its streets" data-eu="Bere kaleak">Sus calles</strong> <small data-en="Perfect for wandering with no plan." data-eu="Norabiderik gabe galtzeko.">Para perderse sin rumbo.</small></li>
+              <li><strong data-en="Arucas Church" data-eu="Arucaseko eliza">Iglesia de Arucas</strong> <small data-en="Parish of San Juan Bautista." data-eu="San Joan Bataiatzailearen parrokia.">Parroquia de San Juan Bautista.</small></li>
+            </ul>
+          </div>
+          <div>
+            <h4 data-en="Where to eat" data-eu="Non jan">Dónde comer</h4>
+            <ul>
+              <li>Emblemática Rooftop</li>
+              <li>Casa Brito</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="zone">
+        <h3>Tejeda</h3>
+        <p class="t-tag" data-en="The summit" data-eu="Gailurra">La cumbre</p>
+        <div class="zone-photos">
+          <figure><img src="img/roque-nublo.jpg" alt="Roque Nublo al atardecer" loading="lazy"><figcaption>Roque Nublo</figcaption></figure>
+          <figure><img src="img/tejeda.jpg" alt="Casas blancas de Tejeda entre montañas" loading="lazy"><figcaption data-en="Tejeda village" data-eu="Tejeda herria">Pueblo de Tejeda</figcaption></figure>
+          <figure><img src="img/pico-nieves.jpg" alt="Vista desde el Pico de las Nieves con el Teide al fondo" loading="lazy"><figcaption>Pico de las Nieves</figcaption></figure>
+        </div>
+        <div class="zone-grid">
+          <div>
+            <h4 data-en="What to see" data-eu="Zer ikusi">Qué ver</h4>
+            <ul class="detail">
+              <li><strong>Cruz de Tejeda</strong> <small data-en="Where the Parador is." data-eu="Paradorea dagoen lekua.">Donde está el Parador.</small></li>
+              <li><strong data-en="Tejeda village" data-eu="Tejeda herria">El pueblo de Tejeda</strong> <small data-en="Named one of the most beautiful villages in Spain." data-eu="Espainiako herri politenetako bat izendatua.">Declarado uno de los pueblos más bonitos de España.</small></li>
+              <li><strong>Roque Nublo</strong> <small data-en="A 20-minute walk there and 20 minutes back." data-eu="20 minutuko ibilaldia joateko eta beste 20 itzultzeko.">Caminata de 20 min de ida y 20 min de vuelta.</small></li>
+              <li><strong>Pico de las Nieves</strong> <small data-en="The highest point on the island: sunset over a sea of clouds." data-eu="Uharteko punturik altuena: ilunabarra hodei-itsaso baten gainean.">El punto más alto de la isla: atardecer sobre un mar de nubes.</small></li>
+            </ul>
+          </div>
+          <div>
+            <h4 data-en="Restaurants" data-eu="Jatetxeak">Restaurantes</h4>
+            <ul>
+              <li>Casa de la Almendra <small data-en="· Tejeda village" data-eu="· Tejeda herria">· Pueblo de Tejeda</small></li>
+              <li>Casa Yolanda <small>· Cruz de Tejeda</small></li>
+            </ul>
+          </div>
+          <div>
+            <h4 data-en="Cafés and sweet shops" data-eu="Kafetegiak eta gozotegiak">Cafeterías y dulcerías</h4>
+            <ul class="detail">
+              <li><small data-en="Any of the ones in Tejeda village. Almond is the speciality, in every form." data-eu="Tejeda herriko edozein. Almendra da espezialitatea, era guztietan.">Cualquiera de las del pueblo de Tejeda. La almendra es la especialidad, en todas sus formas.</small></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="zone">
+        <h3 data-en="Other places to visit" data-eu="Bisitatzeko beste leku batzuk">Otros sitios que visitar</h3>
+        <p class="t-tag" data-en="All over the island" data-eu="Uharte osoan">Por toda la isla</p>
+        <div class="zone-photos four">
+          <figure><img src="img/tufia.jpg" alt="Playa y poblado de Tufia" loading="lazy"><figcaption>Playa de Tufia</figcaption></figure>
+          <figure><img src="img/guayadeque.jpg" alt="Barranco de Guayadeque, verde y escarpado" loading="lazy"><figcaption>Guayadeque</figcaption></figure>
+          <figure><img src="img/tamadaba.jpg" alt="Acantilados de Tamadaba" loading="lazy"><figcaption>Tamadaba</figcaption></figure>
+          <figure><img src="img/galdar.jpg" alt="Plaza de Gáldar con su iglesia" loading="lazy" style="object-position: center 60%"><figcaption>Gáldar</figcaption></figure>
+        </div>
+        <div class="zone-grid">
+          <div>
+            <ul class="detail">
+              <li><strong>Playa de Tufia</strong> <small data-en="A small beach in Telde next to an old fishing village." data-eu="Telden dagoen hondartza txikia, arrantzale-herrixka zahar baten ondoan.">Pequeña playa en Telde junto a un antiguo poblado de pescadores.</small></li>
+              <li><strong>Barranco de Guayadeque</strong> <small data-en="It has restaurants set inside cave houses serving traditional Canarian food." data-eu="Kobazulo-etxeetan sartutako jatetxeak ditu, Kanarietako janari tipikoa jateko.">Tiene restaurantes metidos en casas cueva donde se come comida típica canaria.</small></li>
+            </ul>
+          </div>
+          <div>
+            <ul class="detail">
+              <li><strong>Tamadaba</strong> <small data-en="A pine forest in the north-west with spectacular views of the cliffs." data-eu="Ipar-mendebaldeko pinudia, itsaslabarretarako bista ikusgarriekin.">Pinar en el noroeste con vistas espectaculares a los acantilados.</small></li>
+              <li><strong>Gáldar</strong> <small data-en="Historic centre and the Cueva Pintada Museum and Archaeological Park." data-eu="Alde zaharra eta Cueva Pintada Museo eta Parke Arkeologikoa.">Casco histórico y el Museo y Parque Arqueológico Cueva Pintada.</small></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <figure class="banner">
+        <div class="photos trio">
+          <img src="img/extra-1.jpg" alt="Nere y Nico junto al mar" loading="lazy">
+          <img src="img/extra-3.jpg" alt="Nere y Nico sonriendo frente al puerto" loading="lazy">
+          <img src="img/extra-2.jpg" alt="Nere y Nico sentados en un mirador" loading="lazy">
+        </div>
+        <figcaption data-en="See you in Gran Canaria!" data-eu="Gran Canarian ikusiko dugu elkar!">¡Nos vemos en Gran Canaria!</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ 6. REGALO ============ -->
+    <!-- EDITAR: el número de cuenta y los titulares se ponen en script.js (GIFT_IBAN, GIFT_HOLDERS) -->
+    <section id="regalo" class="section gift">
+      <h2 data-en="Gift" data-eu="Oparia">Regalo</h2>
+      <p class="lead" data-en="The most important thing for us is having you with us this weekend." data-eu="Guretzat, garrantzitsuena asteburua zuekin elkarbanatzea da.">Lo más importante para nosotros es que nos acompañéis este fin de semana.</p>
+      <p data-en="If you’d also like to give us a gift, here is our bank account:" data-eu="Horrez gain opariren bat egin nahi badiguzue, hona hemen gure kontu-zenbakia:">Si además queréis tener un detalle con nosotros, os dejamos nuestro número de cuenta:</p>
+      <div class="iban-box">
+        <p class="iban" id="gift-iban" data-en="We’ll share it here very soon" data-eu="Laster partekatuko dugu hemen">Lo compartiremos aquí muy pronto</p>
+        <p class="iban-holders" id="gift-holders"></p>
+        <button class="btn" id="gift-copy" type="button" hidden data-en="Copy" data-eu="Kopiatu">Copiar</button>
+      </div>
+      <p class="gift-thanks" data-en="Thank you!" data-eu="Eskerrik asko!">¡Gracias!</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Nere &amp; Nico · 2027</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
